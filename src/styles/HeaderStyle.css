@@ -119,3 +119,29 @@ header .roundpoint {
     padding: 1rem !important;
   }
 }
+
+/* Dark Navigation for Food Customization Pages */
+header .navbar.dark-nav {
+  background: white !important;
+  position: relative !important;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 100 !important;
+}
+
+header .navbar.dark-nav.sticky {
+  background: white !important;
+}
+
+header .navbar.dark-nav .nav-link {
+  color: #000 !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+header .navbar.dark-nav .nav-link:hover {
+  color: #667eea !important;
+}
+
+header .navbar.dark-nav .logo img {
+  max-width: 120px;
+}

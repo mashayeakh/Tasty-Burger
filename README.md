@@ -1,214 +1,369 @@
-<!-- # 🍔 Tasty Burger - React Food App
+# 🍔 FoodApp - Food Customization Platform
 
-## 📌 Project Overview
+A modern, interactive food customization application built with React that allows users to select food items, customize them with various ingredients, and review nutritional information before checkout.
 
-Tasty Burger is a modern food ordering web application built with React. It provides an interactive and visually appealing platform for users to explore, order, and enjoy delicious meals. The project uses Vite for a fast development environment and React Router for navigation.
+## ✨ Features
 
----
+### Multi-Step Food Customization Workflow
 
-## 🚀 Features
+- **Step 1: Food Selection** - Browse and select from 4 food categories (Pizza, Soup, Curry, Platter)
+- **Step 2: Ingredient Customization** - Add up to 6 custom ingredients from 12 available options
+- **Step 3: Order Review** - View complete order summary with real-time nutritional calculations
 
-- 🍔 **Modern UI**: Built with Bootstrap and React-Bootstrap for a responsive design.
-- 🔍 **Interactive Navigation**: Utilizes React Router for seamless navigation.
-- 📃 **Dynamic Components**: Organized component structure for maintainability.
-- 🌎 **SEO Optimized**: Proper meta tags for better search visibility.
-- 🎨 **Styled with Bootstrap**: Pre-styled components for a polished look.
-- ⚡ **Fast Performance**: Powered by Vite for rapid development and builds.
-- ⭐ **Food Rating System**: Dynamically calculates star ratings based on user feedback.
-- 🔼 **Smooth ScrollTop Button**: Allows users to smoothly scroll to the top of the page.
-- 📂 **Dynamic Data Handling**: No hardcoded content; all data is managed through the `data` folder.
+### Real-Time Nutritional Tracking
 
----
+- Base food nutrition information displayed at selection
+- Custom ingredient nutrition values
+- Total nutrition calculation (Calories, Protein, Carbs, Fat, Fiber, Calcium, Iron)
+- Individual and cumulative nutrition breakdown
 
-## 📸 Project Screenshots
+### User Experience
 
-### Home Page Hero Section
+- Responsive design for mobile, tablet, and desktop
+- Smooth page transitions and animations
+- Clean, modern UI with gradient accents
+- Easy navigation with persistent navbar
+- Quantity selector for orders
+- Price breakdown calculator
 
-Here’s a preview of the **Hero Section** that welcomes users to the Tasty Burger experience. It showcases the branding and sets the tone for the entire site:
+### Content
 
-![Hero Section](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/hero.png)
+- **8 Food Items**: 2 each of Pizza, Soup, Curry, Platter categories
+- **12 Optional Ingredients**: Carrot, Onion, Beetroot, Fish, Broccoli, Bell Pepper, Mushroom, Spinach, Chicken Breast, Paneer, Tomato, Garlic
+- High-quality food images from Unsplash API
+- Detailed nutritional information for each item
 
-### Menu Section
+## 🛠️ Tech Stack
 
-DEMO: Take a look at our delicious menu with various food options:
+### Frontend Framework
 
-![Menu 1](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/menu-01.png)
+- **React 18** - UI library for building component-based interfaces
+- **React Router v6** - Client-side routing and navigation
+- **React Bootstrap** - Bootstrap components with React integration
 
-When you hover over any menu card, the 'Add to Cart' button smoothly slides up from the bottom:
-![Menu 2](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/menu-02.png)
+### State Management
 
-### Shop Section
+- **React Context API** - Global state management for food selection workflow
+- **React Hooks** - useState, useRef, useContext for component logic
 
-DEMO: Explore our online store and mobile app where you can easily place your order:
+### Styling
 
-![Shop Section](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/shop.png)
+- **CSS3** - Custom styling with gradients, animations, and transitions
+- **Bootstrap 5** - Responsive grid and utility classes
+- **Modern CSS Features** - Flexbox, Grid, Custom Properties
 
-### Reviews Section
+### External Resources
 
-DEMO: Read feedback from our happy customers who loved the food:
+- **Unsplash API** - High-quality food images
+- **React Toastify** - Toast notifications (available for future use)
 
-![Reviews](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/review.png)
-
-### Contact Section
-
-DEMO: Here’s a preview of the Contact section where users can reach out for any inquiries:
-
-![Contact Section](https://raw.githubusercontent.com/Mahmud-Alam/react-food-app/main/public/assets/readme/contact.png)
-
----
-
-## 🏗️ Project Structure
+## 📦 Project Structure
 
 ```
 src/
- ├── components/
- │   ├── cards/
- │   │   ├── Cards.jsx
- │   ├── home/
- │   │   ├── AboutSection.jsx
- │   │   ├── BrandSection.jsx
- │   │   ├── ContactSection.jsx
- │   │   ├── CopyrightSection.jsx
- │   │   ├── HeroSection.jsx
- │   │   ├── MenuSection.jsx
- │   │   ├── PromotionSection.jsx
- │   │   ├── ReviewSection.jsx
- │   │   ├── ShopSection.jsx
- │   ├── layouts/
- │   │   ├── Footer.jsx
- │   │   ├── Header.jsx
- │   │   ├── Layout.jsx
- │   ├── others/
- │   │   ├── ScrollTop.jsx
- │
- ├── data/
- │   ├── aboutData.jsx
- │   ├── burgerData.jsx
- │   ├── contentData.jsx
- │   ├── reviewData.jsx
- │
- ├── pages/
- │   ├── home/
- │   │   ├── index.jsx
- │
- ├── styles/
- │   ├── HeaderStyle.css
- │   ├── HomeStyle.css
- │
- ├── utils/
- │   ├── Rating.jsx
- │
- ├── App.jsx
- ├── main.jsx
- ├── index.css
+├── components/
+│   ├── cards/
+│   │   └── Cards.jsx
+│   ├── home/
+│   │   ├── AboutSection.jsx
+│   │   ├── BrandSection.jsx
+│   │   ├── ContactSection.jsx
+│   │   ├── CopyrightSection.jsx
+│   │   ├── HeroSection.jsx
+│   │   ├── MenuSection.jsx
+│   │   ├── PromotionSection.jsx
+│   │   ├── ReviewSection.jsx
+│   │   └── ShopSection.jsx
+│   ├── layouts/
+│   │   ├── Header.jsx (Navbar with navigation)
+│   │   ├── Footer.jsx
+│   │   ├── Layout.jsx (Main layout wrapper)
+│   │   └── Navbar.jsx (Alternative navbar)
+│   └── others/
+│       └── ScrollTop.jsx
+├── context/
+│   ├── CartContext.jsx (Shopping cart context)
+│   └── FoodSelectionContext.jsx (Multi-step workflow state)
+├── data/
+│   ├── foodItemsData.jsx (8 food items with nutrition)
+│   ├── ingredientsData.jsx (12 ingredients with nutrition)
+│   ├── aboutData.jsx
+│   ├── burgerData.jsx
+│   ├── contentData.jsx
+│   └── reviewData.jsx
+├── pages/
+│   ├── home/
+│   │   └── index.jsx
+│   ├── foodSelection/
+│   │   ├── index.jsx
+│   │   └── FoodSelectionStyle.css
+│   ├── ingredientsSelection/
+│   │   ├── index.jsx
+│   │   └── IngredientsSelectionStyle.css
+│   └── orderReview/
+│       ├── index.jsx
+│       └── OrderReviewStyle.css
+├── styles/
+│   ├── HeaderStyle.css
+│   ├── HomeStyle.css
+│   └── toastStyles.css
+├── App.jsx (Main app component with routing)
+├── index.css
+└── main.jsx
 ```
 
----
-
-## 🔧 Installation & Setup
+## 🚀 Getting Started
 
 ### Prerequisites
 
-Make sure you have the following installed:
+- Node.js (v14 or higher)
+- npm or yarn package manager
 
-- [Node.js](https://nodejs.org/) (LTS version recommended)
-- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+### Installation
 
-### Clone the Repository
+1. **Clone the repository**
 
-```sh
-git clone https://github.com/Mahmud-Alam/react-food-app.git
-cd react-food-app
-```
+   ```bash
+   git clone https://github.com/mashayeakh/Tasty-Burger.git
+   cd food_app
+   ```
 
-### Install Dependencies
+2. **Install dependencies**
 
-```sh
-npm install
-```
+   ```bash
+   npm install
+   ```
 
-### Install Required Packages
+3. **Start the development server**
 
-```sh
-npm install react-router-dom@latest react-bootstrap bootstrap react-bootstrap-icons
-```
+   ```bash
+   npm run dev
+   ```
 
-### Run the Project
-
-```sh
-npm run dev
-```
-
-The app will be available at `http://localhost:5173/`.
+4. **Open in browser**
+   - Navigate to `http://localhost:5175` (or the port shown in terminal)
+   - App automatically opens on `localhost:5175`
 
 ### Build for Production
 
-```sh
+```bash
 npm run build
 ```
 
-### Lint the Code
+### Preview Production Build
 
-```sh
-npm run lint
+```bash
+npm run preview
 ```
 
----
+## 📱 How to Use
 
-## 🌐 Deployment on Vercel
+### Navigation
 
-The project is deployed on **Vercel** for fast and reliable hosting.
+1. **Home Page** - Welcome page with app overview and featured content
+   - Click "Customize Food Now" button to start
+   - OR click "Customize Food" in navbar
 
-🔗 **Live Demo:** [Tasty Burger by MD Masayeakh](https://food-app-mahmud.vercel.app/)
+2. **Food Selection Page** (`/food-selection`)
+   - Select a food category (Pizza, Soup, Curry, Platter)
+   - Browse available food items with images and descriptions
+   - Click "Select" button on any food item to proceed
+   - Click logo to return home
 
----
+3. **Ingredients Selection Page** (`/select-ingredients`)
+   - View selected food with base nutrition information
+   - See included ingredients (locked by default)
+   - Choose up to 6 optional ingredients from the available list
+   - Track your selections with the counter (0/6)
+   - Click "Review Order →" to proceed
+   - Click "Back" to select different food
 
-## 🛠️ Technologies Used
+4. **Order Review Page** (`/order-review`)
+   - View complete order summary with food image
+   - Adjust quantity with +/- buttons
+   - See all ingredients (included + custom)
+   - View total nutritional information with detailed breakdown
+   - See price breakdown (base price + ingredient cost × quantity)
+   - Click "Proceed to Checkout" to finalize
+   - Click logo to return home
 
-- **React 19** - Component-based UI
-- **React Router 7** - Navigation and routing
-- **Bootstrap 5 & React-Bootstrap** - UI styling
-- **React-Bootstrap Icons** - Icons for UI elements
-- **Vite** - Fast development and build tool
-- **ESLint** - Code quality and linting
-- **React Hooks** - `useState`, `useEffect`, and `forwardRef` for state management and effects
-- **Utility Functions**:
-  - `Rating` Component: Handles food rating star counts dynamically based on user feedback.
-  - `ScrollTop` Button: Provides smooth scrolling to the top of the page.
-  - `Data Folder`: Contains all data for the project, ensuring dynamic handling with no hardcoded text.
+### Navigation Links
 
----
+- **Logo** - Always returns to home page
+- **ABOUT** - Scrolls to about section (home page only)
+- **OUR MENU** - Scrolls to menu section (home page only)
+- **CUSTOMIZE FOOD** - Takes to food selection page
+- **SHOP** - Scrolls to shop section (home page only)
+- **CONTACT** - Scrolls to contact section (home page only)
 
-## 📜 Meta Tags (SEO)
+## 🎨 UI/UX Features
 
-```html
-<meta
-  name="description"
-  content="Enjoy fresh, delicious, and affordable meals with Tasty Burger by Mahmud Alam. Order online for fast delivery and delicious food!"
-/>
-<meta
-  name="keywords"
-  content="Mahmud Alam, Tasty Burger, Pocket Kitchen, food delivery, delicious meals, online food order, fast delivery, affordable food"
-/>
-<meta name="author" content="Mahmud Alam" />
-<meta name="language" content="English" />
-<meta name="robots" content="index, follow" />
+### Color Scheme
+
+- **Primary Purple** - `#667eea` to `#764ba2` gradient for accents
+- **Clean White** - Background for clarity and readability
+- **Dark Text** - `#333` for optimal contrast
+
+### Interactive Elements
+
+- Animated buttons with hover effects
+- Smooth page transitions
+- Category filter buttons with active states
+- Ingredient selection with visual feedback
+- Nutrition cards with hover animations
+- Price breakdown display with real-time calculations
+
+### Responsive Design
+
+- Mobile-first approach
+- Tablet optimized layouts
+- Desktop enhanced experience
+- Flexible grid system
+- Touch-friendly buttons and interactions
+
+## 📊 Data Structure
+
+### Food Item Object
+
+```javascript
+{
+  id: "pizza-001",
+  name: "Margherita Pizza",
+  category: "Pizza",
+  image: "https://images.unsplash.com/...",
+  description: "Classic pizza with tomato, mozzarella, and basil",
+  baseNutrition: {
+    calories: 285,
+    protein: 12,
+    carbs: 36,
+    fat: 10,
+    fiber: 2,
+    calcium: 180,
+    iron: 2.5
+  },
+  defaultIngredients: ["Tomato Sauce", "Mozzarella Cheese", "Basil"]
+}
 ```
 
+### Ingredient Object
+
+```javascript
+{
+  id: "ing-001",
+  name: "Carrot",
+  image: "https://images.unsplash.com/...",
+  nutrition: {
+    calories: 25,
+    protein: 0.6,
+    carbs: 6,
+    fat: 0.2,
+    fiber: 1.7,
+    calcium: 20,
+    iron: 0.3
+  }
+}
+```
+
+## 🔄 State Management
+
+### FoodSelectionContext
+
+Manages the multi-step food customization workflow:
+
+- `selectedFood` - Currently selected food item
+- `selectedIngredients` - Array of selected custom ingredients (max 6)
+- `quantity` - Order quantity
+- `calculateTotalNutrition()` - Computes total nutrition from base + ingredients
+- `resetSelection()` - Clears selections for new order
+
+### CartContext
+
+Available for future shopping cart functionality
+
+## 🎯 Key Components
+
+### Header.jsx
+
+- Responsive navbar with navigation links
+- Dark mode support for customization pages
+- Logo navigation to home page
+- Mobile hamburger menu
+
+### Layout.jsx
+
+- Main layout wrapper for pages
+- Includes Header and Footer
+- Supports dark navbar mode prop
+
+### FoodSelectionContext
+
+- Central state management for workflow
+- Nutrition calculation logic
+- Ingredient management (add/remove)
+
+## 🔮 Future Enhancements
+
+- [ ] User authentication and accounts
+- [ ] Order history and saved preferences
+- [ ] Shopping cart with multiple items
+- [ ] Payment gateway integration
+- [ ] Dietary restriction filters (Vegan, Gluten-free, etc.)
+- [ ] Favorite items/recipes
+- [ ] Advanced search and filtering
+- [ ] User reviews and ratings
+- [ ] Admin dashboard for menu management
+- [ ] Order tracking system
+- [ ] Mobile app version
+- [ ] API integration for backend
+
+## 🐛 Known Issues & Fixes
+
+### Fixed Issues
+
+- ✅ Navbar visibility on all pages
+- ✅ Logo navigation to home page
+- ✅ Black text on customization pages
+- ✅ Button visibility on white background
+- ✅ Image loading from external sources
+
+## 📝 CSS Files
+
+- `HeaderStyle.css` - Navigation styling with dark mode support
+- `FoodSelectionStyle.css` - Food selection page styling
+- `IngredientsSelectionStyle.css` - Ingredients page styling
+- `OrderReviewStyle.css` - Order review page styling
+- `HomeStyle.css` - Home page styling
+- `toastStyles.css` - Toast notification styling
+
+## 🔐 Security & Performance
+
+- React Router for secure client-side routing
+- Context API for efficient state management
+- Optimized component rendering with React hooks
+- Lazy loading support for images
+- Mobile-optimized performance
+
+## 📄 License
+
+This project is part of the Programming Hero practice series. All rights reserved.
+
+## 👨‍💻 Developer
+
+**Mashaya Eakh**
+
+- GitHub: [@mashayeakh](https://github.com/mashayeakh)
+- Repository: [Tasty-Burger](https://github.com/mashayeakh/Tasty-Burger)
+
+## 🤝 Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/mashayeakh/Tasty-Burger/issues).
+
+## 📞 Support
+
+For support, questions, or suggestions, please open an issue on the GitHub repository.
+
 ---
 
-## 🏆 Author
+**Made with ❤️ using React, Bootstrap, and CSS3**
 
-**Mahmud Alam**
-
-- Portfolio Website: [Mahmud Alam](https://mahmudalam.com/)
-- 📧 mahmudalam.official@gmail.com
-
----
-
-## 🎉 Acknowledgments
-
-- Thanks to the React and Bootstrap communities for making development easier.
-- Special appreciation for Vite's incredible performance!
-
-Enjoy coding! 🚀 -->
+Last Updated: February 2026

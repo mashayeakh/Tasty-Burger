@@ -37,6 +37,10 @@ function HeroSection() {
               <Link to={path} className="btn order_now">
                 {buttonText}
               </Link>
+              <br />
+              <Link to="/food-selection" className="btn order_now" style={{marginTop: '15px'}}>
+                Customize Food Now
+              </Link>
             </div>
           </Col>
         </Row>

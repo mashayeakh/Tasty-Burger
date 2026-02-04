@@ -1,7 +1,7 @@
 import Header from "./Header";
 import Footer from "./Footer";
 
-function Layout({ children, aboutRef, menuRef, shopRef, contactRef }) {
+function Layout({ children, aboutRef, menuRef, shopRef, contactRef, darkNav = false }) {
   return (
     <>
       <Header
@@ -9,6 +9,7 @@ function Layout({ children, aboutRef, menuRef, shopRef, contactRef }) {
         menuRef={menuRef}
         shopRef={shopRef}
         contactRef={contactRef}
+        darkNav={darkNav}
       />
       <div>{children}</div>
       <Footer />

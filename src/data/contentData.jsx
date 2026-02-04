@@ -96,7 +96,7 @@ export const contactSectionContent = {
 export const footerSectionContent = [
   {
     heading: "Location",
-    descriptions: ["MetroStation Road", "Mirpur 10, Dhaka", "Bangladesh"],
+    descriptions: ["Dhaka, Bangladesh"],
   },
   {
     heading: "Working Hours",
@@ -125,7 +125,7 @@ export const footerSectionContent = [
 
 export const copyrightSectionContent = {
   year: "2025",
-  owner: "Mahmud Alam",
+  owner: "Masayeakh Islam",
   ownerUrl: "https://mahmudalam.com/",
   reserveText: "All Rights Reserved",
   links: [
